@@ -1,0 +1,11 @@
+[
+  {"sample_id":"S01","experience":[{"tags":["sales","device","public_new"],"evidence":"负责设备销售，独立开发公立医院新客户。"}]},
+  {"sample_id":"S02","experience":[{"tags":["sales","aesthetic","private_new"],"evidence":"负责医美设备销售，开发民营医美机构新客户。"}]},
+  {"sample_id":"S03","experience":[{"tags":["sales","device"],"evidence":"负责设备销售，客户开发方式未说明。"}]},
+  {"sample_id":"S04","experience":[{"tags":["sales","aesthetic"],"evidence":"负责民营机构现有客户维护，未描述新客户开发。"}]},
+  {"sample_id":"S05","experience":[{"tags":["sales","device","public_new"],"evidence":"负责设备销售并开发公立医院。"},{"tags":["sales","aesthetic","private_new"],"evidence":"负责医美耗材销售并开发民营机构。"}]},
+  {"sample_id":"S06","experience":[{"tags":["device","public_new"],"evidence":"负责设备交付，不负责销售。"}]},
+  {"sample_id":"S07","experience":[{"tags":["sales","device","public_new"],"evidence":""}]},
+  {"sample_id":"S08","experience":[{"tags":["sales","device"],"evidence":"在一家设备公司负责销售。"},{"tags":["sales","public_new"],"evidence":"另一段经历做公立医院新客户开发，产品未说明。"}]},
+  {"sample_id":"S09","experience":[{"tags":["sales","aesthetic","private_new"],"evidence":"开发民营医美机构新客户。"},{"tags":["sales","device"],"evidence":"另一段设备销售经历未说明客户类型。"}]}
+]
